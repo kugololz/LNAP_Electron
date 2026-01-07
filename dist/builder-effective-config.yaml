@@ -1,0 +1,18 @@
+directories:
+  output: dist
+  buildResources: build
+appId: dev.lnap.naturalapython
+productName: Natural a Python
+files:
+  - filter:
+      - main.js
+      - preload.js
+      - renderer/**/*
+mac:
+  target:
+    - dmg
+  category: public.app-category.developer-tools
+win:
+  target:
+    - nsis
+electronVersion: 30.5.1

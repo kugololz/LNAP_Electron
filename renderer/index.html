@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Natural a Python</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main-content">
+    <div class="chat-container">
+        <div class="chat-message ai">
+            <div class="message-content">
+                <p>Hola. Estoy listo para convertir tus ideas en código Python. ¿Qué quieres crear?</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="chat-input-area">
+
+    <div class="lang-switch-container">
+        <button id="lang-py" class="lang-btn active">Python</button>
+        <button id="lang-cpp" class="lang-btn">C++</button>
+    </div>
+    <div class="input-wrapper">
+        <textarea id="userInput" placeholder="Ej: crea una función que sume dos números..." rows="1"></textarea>
+        <button id="generateBtn">
+        </button>
+    </div>
+</div>
+
+<div id="clippy-container">
+    <div id="clippy-icon" title="Haz clic para un consejo">💡</div>
+    <div id="clippy-bubble">
+        <button id="clippy-close-btn">×</button>
+        <p id="clippy-tip-text">¡Hola! Haz clic para un consejo.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
